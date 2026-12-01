@@ -254,7 +254,7 @@ export const useCartStore = create<CartState>()(
           get().items.reduce((sum, i) => sum + i.price * i.quantity, 0),
       })),
       {
-        name: 'gnp-cart',
+        name: 'app-cart',
         partialize: (state) => ({ items: state.items }),
       }
     ),
@@ -287,7 +287,7 @@ export const usePreferencesStore = create<PreferencesState>()(
       setItemsPerPage: (itemsPerPage) => set({ itemsPerPage }),
       setCurrency: (currency) => set({ currency }),
     }),
-    { name: 'gnp-preferences' }
+    { name: 'app-preferences' }
   )
 );
 ```

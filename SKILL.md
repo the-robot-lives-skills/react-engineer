@@ -63,7 +63,7 @@ plan 3–5 style directions → prepare `.media.prompt` prompts (provider
 choice per the workflow's provider quick reference) → **hard gate: user
 approves plan + prompts** → generate → agent critique + user feedback
 loop → proceed only with the user-selected direction. Tool detection: `generate-media-prompt`
-CLI first, npl-mcp media tool when live, inline SVG/HTML fallback with
+CLI first, MCP media tool when live, inline SVG/HTML fallback with
 disclosed downgrade.
 
 This skill's mockups: screen style boards.

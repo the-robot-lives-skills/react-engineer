@@ -136,7 +136,7 @@ export const useCheckoutStore = create<CheckoutState>()(
         }),
     }),
     {
-      name: 'gnp-checkout',
+      name: 'app-checkout',
       // Don't persist sensitive payment data in production
       // Only persist shipping and wizard state for resume functionality
       partialize: (state) => ({
@@ -821,7 +821,7 @@ If the user opens checkout in two tabs, Zustand persist can cause conflicts. Mit
 // Listen for storage changes from other tabs
 useEffect(() => {
   function handleStorageChange(e: StorageEvent) {
-    if (e.key === 'gnp-checkout') {
+    if (e.key === 'app-checkout') {
       // Re-hydrate from storage
       useCheckoutStore.persist.rehydrate();
     }

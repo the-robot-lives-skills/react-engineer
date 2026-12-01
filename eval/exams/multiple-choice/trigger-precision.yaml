@@ -34,12 +34,12 @@ questions:
         text: "Migrate from Pages Router to App Router"
         correct: false
       - label: C
-        text: "Design a Noizu entity with Ecto persistence"
+        text: "Design an Ecto schema with Elixir persistence"
         correct: true
       - label: D
         text: "Implement optimistic updates with RTK Query"
         correct: false
-    explanation: Noizu entity design is noizu-frameworks territory.
+    explanation: Ecto schema design is elixir-engineer territory.
 
   - id: tp-003
     question: '"Core Web Vitals" and "Turbopack" are triggers for which skill?'
